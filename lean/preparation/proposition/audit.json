@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The two corners fixed by reflection are the endpoints of the cut path.",
+      "clause": "polyhedron",
+      "conclusion": "Finite extreme vertices with a full-dimensional convex hull give the input class in the target using the same polyhedron.",
+      "definitions": "Finite extreme vertices with a full-dimensional convex hull give the input class.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The hull has nonempty Euclidean interior and its listed points are extreme.",
+      "nonvacuity": "A tetrahedron meets the finite, extreme and full-dimensional input conditions.",
+      "quantifiers": "Every finite vertex set satisfying the full-dimensional and extremality tests is allowed.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two corners fixed by reflection are the endpoints of the cut path.",
+      "clause": "cut",
+      "conclusion": "The reflection pairs the two boundary arcs of a disk to form one simple path in the target using the same polyhedron.",
+      "definitions": "The reflection pairs the two boundary arcs of a disk to form one simple path.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The hull has nonempty Euclidean interior and its listed points are extreme.",
+      "nonvacuity": "A tetrahedron meets the finite, extreme and full-dimensional input conditions.",
+      "quantifiers": "Every finite vertex set satisfying the full-dimensional and extremality tests is allowed.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two corners fixed by reflection are the endpoints of the cut path.",
+      "clause": "vertices",
+      "conclusion": "Every extreme point of the hull belongs to the image of the cut boundary in the target using the same polyhedron.",
+      "definitions": "Every extreme point of the hull belongs to the image of the cut boundary.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The hull has nonempty Euclidean interior and its listed points are extreme.",
+      "nonvacuity": "A tetrahedron meets the finite, extreme and full-dimensional input conditions.",
+      "quantifiers": "Every finite vertex set satisfying the full-dimensional and extremality tests is allowed.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two corners fixed by reflection are the endpoints of the cut path.",
+      "clause": "flat",
+      "conclusion": "The finite triangular cover supplies two affine maps on each tile and equal distances in the target using the same polyhedron.",
+      "definitions": "The finite triangular cover supplies two affine maps on each tile and equal distances.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The hull has nonempty Euclidean interior and its listed points are extreme.",
+      "nonvacuity": "A tetrahedron meets the finite, extreme and full-dimensional input conditions.",
+      "quantifiers": "Every finite vertex set satisfying the full-dimensional and extremality tests is allowed.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two corners fixed by reflection are the endpoints of the cut path.",
+      "clause": "overlap",
+      "conclusion": "Interior points of the disk never have the same planar image as a distinct disk point in the target using the same polyhedron.",
+      "definitions": "Interior points of the disk never have the same planar image as a distinct disk point.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The hull has nonempty Euclidean interior and its listed points are extreme.",
+      "nonvacuity": "A tetrahedron meets the finite, extreme and full-dimensional input conditions.",
+      "quantifiers": "Every finite vertex set satisfying the full-dimensional and extremality tests is allowed.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two corners fixed by reflection are the endpoints of the cut path.",
+      "clause": "free",
+      "conclusion": "The unrestricted problem places no edge constraint on the reflected boundary arcs in the target using the same polyhedron.",
+      "definitions": "The unrestricted problem places no edge constraint on the reflected boundary arcs.",
+      "dependencies": "The construction uses real affine maps, convex hulls and Euclidean distances on finite-dimensional spaces.",
+      "hypotheses": "The hull has nonempty Euclidean interior and its listed points are extreme.",
+      "nonvacuity": "A tetrahedron meets the finite, extreme and full-dimensional input conditions.",
+      "quantifiers": "Every finite vertex set satisfying the full-dimensional and extremality tests is allowed.",
+      "scope_and_credit": "The fixed Problem 77 entry and the original Demaine et al. paper supply the geometric scope and credit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4450d1aa121e0ca975ea95b3ea4e3374a80d40cdffe1f4303b8c06eadfc9ab65",
+  "repository": "lean4human/L4H-20261216-045227-9E90-ConvexPolyhedronZipperUnfolding",
+  "reviewer_operation": "site-review-ht9-6wxMEK8y1NyNVdDCT_lzPhE05wR-L9sf19qJH28",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "One square disk models the cut surface. The reflection exchanges the two boundary arcs and fixes their endpoints. The fiber condition identifies precisely those two copies of a simple path. Finitely many triangular pieces give continuity and a piecewise isometric planar development. The freedom to cut across face interiors is preserved. The target preserves the listed source conclusion and its geometric assumptions.",
+  "source_digest": "fec6aed250a6c3d32e05d64b40671c04d47b9a86426a5b8ed2670f65811c7df7",
+  "target_id": "proposition"
+}
