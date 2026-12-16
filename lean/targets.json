@@ -12,22 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "0fa168190c749aa62b88fbc166252833705ebd68a5237ef43c3727f51e32d162",
-      "source": {
-        "revision": "1c157f0f6373b0fe7ded9d88dda3f8488ca36602",
-        "path": "README.md",
-        "sha256": "fec6aed250a6c3d32e05d64b40671c04d47b9a86426a5b8ed2670f65811c7df7",
-        "authors": [
-          "Erik D. Demaine",
-          "Martin L. Demaine",
-          "Anna Lubiw",
-          "Arlo Shallit",
-          "Jonah L. Shallit"
-        ],
-        "locator": "Problem 77, Statement, unrestricted polygonal path",
-        "prior_credit": "In the extended CCCG 2010 paper, Erik D. Demaine, Martin L. Demaine, Anna Lubiw, Arlo Shallit and Jonah L. Shallit ask Open Problem 2. Joseph O’Rourke recorded it as TOPP 77 in 2012."
-      },
       "reading": {
         "en": {
           "statement": "Can every convex polyhedron $P$ be cut along a single simple polygonal path visiting all vertices and unfolded without overlap into the plane? The path may cross face interiors.",
@@ -39,7 +23,47 @@
           "title": "凸多面体的拉链展开",
           "value": "允许路径穿过面内部，是否就能让每个凸多面体都有拉链展开？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The planar boundary may touch itself or run along itself. No interior point can coincide with another point. The two endpoints of the cut are fixed by the boundary pairing.",
+        "correspondence": {
+          "conclusion": "For each admissible vertex set there must be a pair of maps realizing one such development.",
+          "correspondence": "A square parametrizes the abstract disk. Swapping the coordinates pairs the two boundary arcs and fixes just their common endpoints. On each arc the surface map is injective. Its fibers identify exactly matching points of the two arcs. The finite closed triangle cover gives continuity by pasting. The quotient maps homeomorphically onto the surface by compactness. Piecewise distance equality preserves lengths on both banks of the path. Conversely, mark matching breakpoints on the banks of a cut disk, extend the resulting piecewise linear boundary parametrization over the disk by triangulation, and refine with the faces and folds. This gives the two piecewise affine maps without requiring a square planar image.",
+          "definitions": "The surface map covers the boundary of the convex hull. The plane map is injective against every point of the disk whenever one argument is interior. Both maps are affine on the same finite triangular cover.",
+          "hypotheses": "No restriction to edges and no constraint on the number of crossings of a face by distinct segments.",
+          "reviewer": "site-review-ht9-6wxMEK8y1NyNVdDCT_lzPhE05wR-L9sf19qJH28",
+          "scope": "Single polygonal path on a convex polyhedron, with face crossings allowed.",
+          "source_statement": "Can every convex polyhedron $P$ be cut along a single simple polygonal path visiting all vertices and unfolded without overlap into the plane? The path may cross face interiors."
+        },
+        "dependencies": "Convex hulls, affine maps, Euclidean distances, interiors and frontiers.",
+        "domains": "Bounded full-dimensional convex polyhedra in real three-space. Each is recorded by its finite set of extreme vertices.",
+        "evidence": {
+          "audit_sha256": "1023a6df99858ade1bfe7f62f4b32caf795f75e331df3574efc04a0d491a2ecf",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4450d1aa121e0ca975ea95b3ea4e3374a80d40cdffe1f4303b8c06eadfc9ab65"
+        },
+        "nonvacuity": "A regular tetrahedron admits a path along three successive edges and has an unfolding into four equilateral triangles.",
+        "preparer": "site-publication-1c157f0f6373b0fe7ded9d88dda3f8488ca36602",
+        "reviewer": "site-review-ht9-6wxMEK8y1NyNVdDCT_lzPhE05wR-L9sf19qJH28",
+        "source_sha256": "fec6aed250a6c3d32e05d64b40671c04d47b9a86426a5b8ed2670f65811c7df7",
+        "target_digest": "0fa168190c749aa62b88fbc166252833705ebd68a5237ef43c3727f51e32d162"
+      },
+      "source": {
+        "authors": [
+          "Erik D. Demaine",
+          "Martin L. Demaine",
+          "Anna Lubiw",
+          "Arlo Shallit",
+          "Jonah L. Shallit"
+        ],
+        "locator": "Problem 77, Statement, unrestricted polygonal path",
+        "path": "README.md",
+        "prior_credit": "In the extended CCCG 2010 paper, Erik D. Demaine, Martin L. Demaine, Anna Lubiw, Arlo Shallit and Jonah L. Shallit ask Open Problem 2. Joseph O’Rourke recorded it as TOPP 77 in 2012.",
+        "revision": "1c157f0f6373b0fe7ded9d88dda3f8488ca36602",
+        "sha256": "fec6aed250a6c3d32e05d64b40671c04d47b9a86426a5b8ed2670f65811c7df7"
+      },
+      "state": "ready",
+      "target_digest": "0fa168190c749aa62b88fbc166252833705ebd68a5237ef43c3727f51e32d162"
     }
   }
 }
